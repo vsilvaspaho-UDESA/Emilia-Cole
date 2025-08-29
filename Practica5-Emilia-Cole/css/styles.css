@@ -1,0 +1,110 @@
+ul{
+  list-style: none;
+  font-family: Open Sans;
+  padding: 20px;
+  font-weight: lighter;
+  text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.index{
+    background-image: URL("../img/home.jpg");
+    background-attachment: fixed;
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+.about{
+    background-image: URL("../img/about.jpg");
+    background-attachment: fixed;
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+.music{
+    background-color: white;
+}
+h1{
+    font-family: RaleWay;
+    font-size: 73px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.h2_uno{
+    margin: 150px 0px;
+    font-family: Work Sans;
+    font-weight: normal;
+}
+.h2_dos{
+    margin: 45px 0px;
+    font-family: Work Sans;
+    font-weight: normal;
+}
+h2{
+    margin: 0px;
+    font-weight: normal;
+    font-size: 40px;
+}
+.music_h2{
+    font-family: Open Sans;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.contact_h2{
+    font-family: Open Sans;
+    margin: 5px;
+    font-weight: bold;
+    font-size: 30px;
+}
+h3{
+    font-family: Open Sans;
+    font-size: 30px;
+    font-weight: normal;
+    color: darkcyan;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+p{
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: normal;
+    color: darkcyan;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.music_p{
+    font-family: Open Sans;
+    font-weight: normal;
+    font-size: 15px;
+    color: black;
+    margin: 0px;
+}
+ol{
+    list-style-type: decimal-leading-zero;
+}
+.music_li{
+    margin: 30px 0px;
+    font-family: Open Sans;
+}
+section{
+    width: 900px;
+    height: 900px;
+}
+.contact_h3{
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: normal;
+    color: darkcyan;
+}
+.contact_p{
+    font-family: Open Sans;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+}
+.contact_p a{
+    font-family: Open Sans;
+    font-size: 15px;
+    font-weight: lighter;
+    color: black;
+}
